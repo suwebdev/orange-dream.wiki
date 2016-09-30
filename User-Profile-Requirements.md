@@ -14,4 +14,6 @@ In order to deploy this site, it must conform to the requirements for our user p
 
 *Each user profile page must display the user's favorite poems. 
 
+*Each user profile page must display the user's biography text.
+
 
