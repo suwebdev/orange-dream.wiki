@@ -14,6 +14,7 @@ Want to contribute? Thanks! Use the [[Requirements Template | requirements-templ
 
 * [[Server Requirements | server-requirements]]
 * [[User Profile Requirements | user-profile-requirements]]
+* [Navigation Requirements](https://github.com/suwebdev/orange-dream/wiki/Navigation-Requirements)
 
 ## User Stories
 Please use the User Story Template to submit user stories and link them here.
