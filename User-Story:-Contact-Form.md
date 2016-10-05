@@ -3,6 +3,6 @@ Story: As a user, I want to send a message to the website administrators, so tha
 Estimated Size: size
 
 Acceptance Criteria:
-1. The form is submitted when all inputs are filled.
 
 1. The form is submitted when all inputs are filled.
+2. Something else.
