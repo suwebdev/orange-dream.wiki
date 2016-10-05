@@ -4,4 +4,5 @@ Estimated Size: size
 
 Acceptance Criteria:
 
-List of acceptance criteria.
+1. The user can not suggest a poem if they are not logged into the site.
+2. The page will provide a confirmation message if the form has been submitted correctly.
