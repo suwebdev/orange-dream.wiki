@@ -1,4 +1,4 @@
-Story: As a , I want to , so that .
+Story: As a user, I want to favorite a poem, so that I have a saved list of my favorite poems.
 
 Estimated Size: size
 
