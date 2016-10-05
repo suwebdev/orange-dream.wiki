@@ -1,7 +1,6 @@
-Story: As a , I want to , so that .
+Story: As a user, I want to send a message to the website administrators, so that I can ask questions to the website administrators.
 
 Estimated Size: size
 
 Acceptance Criteria:
-
-List of acceptance criteria.
+1. The form is submitted when all inputs are filled. 
