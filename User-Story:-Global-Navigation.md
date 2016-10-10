@@ -7,5 +7,5 @@
 
 * Intuitive and consistent navigation across all pages of site, including colors and fonts.
 * Clear titles for all links.
-* Include links to all global pages such as: Home, About, Contact, Poems (w/alphabetical dropdown), Poets (w/alphabetical dropdown), Search, and Suggest a Poem
-* Include signin/signup links.
+* Include links to all global pages such as: Home, About, Contact, Poems (w/alphabetical dropdown), Poets (w/alphabetical dropdown), Topics (w/dropdown), Search, and Suggest a Poem
+* Will include signin/signup links.
