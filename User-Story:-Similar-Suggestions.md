@@ -4,10 +4,13 @@ Estimated Size: ???
 
 Acceptance Criteria:
 
-	1. When users click on the star icon three similar suggestions will be populated immediately under the current poem/image.
+	• When users click on the star icon three similar suggestions will be populated immediately 
+under the current poem/image.
 
-	2. If more than three poems and/or images are found a link reading, “See more”, will follow the three visible suggestions.
+	• If more than three poems and/or images are found a link reading, “See more”, will follow 
+the three visible suggestions.
 
-	3. If no suggestions are found a message reading, “No similar work found. Help us grow our collection by submitting suggestions.”
+	• If no suggestions are found a message reading, “No similar work found. Help us grow our 
+collection by submitting suggestions.”
 
 	•	The last word ‘suggestions’ will be linked to the suggestion form.
