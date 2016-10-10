@@ -3,7 +3,6 @@ Story: As a user,  I want suggestions of poems and images (based on shared theme
 Estimated Size: ???
 
 Acceptance Criteria:
-
 	• When users click on the star icon three similar suggestions will be populated immediately 
 under the current poem/image.
 
