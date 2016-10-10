@@ -1,4 +1,4 @@
-Story: As a visually impaired user, I want the site to be set up to support screen readers, so that I can fully engage in the with the content.
+Story: As a visually impaired user, I want the site to be set up to support screen readers, so that I can fully engage with the content.
 
 Estimated Size: ???
 
