@@ -1,6 +1,6 @@
 Story: As a user with low visual contrast sensitivity, I want the site to be built using colors with high contrast ratios, so that I can read the poems and text.
 
-Estimated Size: ???
+Estimated Size: Jens(sm), ???
 
 Acceptance Criteria:
 
