@@ -1,6 +1,6 @@
 Story: As a user, I want to favorite a poem, so that I have a saved list of my favorite poems.
 
-Estimated Size: 2 weeks
+Estimated Size: Jens (lg), 2 weeks
 
 Acceptance Criteria:
 
