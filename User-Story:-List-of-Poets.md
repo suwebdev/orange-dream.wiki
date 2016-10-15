@@ -1,6 +1,6 @@
 **Story:** As a user, I want to see a list of all poets with poems on the site in one place so that I can browse poems by author.
 
-**Estimated Size:** Jens (lg), 
+**Estimated Size:** Jens (lg), Charles (lg) 
 
 **Acceptance Criteria:**
 
