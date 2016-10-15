@@ -1,6 +1,6 @@
 **Story:** As a user I want to easily and intuitively navigate the page that I'm currently viewing so I can access various pages of a longer poem without scrolling.
 
-**Estimated Size:** Jens (sm),
+**Estimated Size:** Jens (sm), Charles (md)
 
 **Acceptance Criteria:**
 
