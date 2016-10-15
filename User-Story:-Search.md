@@ -1,6 +1,6 @@
 **Story:** As a user I want to search the website by poem, poet, or topic so that I can quickly find what I'm looking for.
 
-**Estimated Size:** Jens (lg),
+**Estimated Size:** Jens (lg), Charles (lg)
 
 **Acceptance Criteria:**
 
