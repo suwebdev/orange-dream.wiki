@@ -1,6 +1,6 @@
 Story: As a user, I want to edit my profile page, so that the page provides some information about me.
 
-Estimated Size: Jens (lg), Charles (2 weeks),
+Estimated Size: Jens (lg), Charles (lg),
 
 Acceptance Criteria:
 
