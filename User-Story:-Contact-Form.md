@@ -1,6 +1,6 @@
 Story: As a user, I want to send a message to the website administrators, so that I can ask questions to the website administrators.
 
-Estimated Size: Jens (md), Charles (1 week),
+Estimated Size: Jens (md), Charles (md),
 
 Acceptance Criteria:
 
