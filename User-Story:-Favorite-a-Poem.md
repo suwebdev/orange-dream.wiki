@@ -1,6 +1,6 @@
 Story: As a user, I want to favorite a poem, so that I have a saved list of my favorite poems.
 
-Estimated Size: Jens (lg), Charles (lg),
+Estimated Size: Jens (lg), Charles (lg), MaryH (lg)
 
 Acceptance Criteria:
 
