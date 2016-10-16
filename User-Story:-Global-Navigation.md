@@ -1,7 +1,7 @@
 
 **Story:** As a user I want to easily and intuitively navigate the main pages of the site so that I can quickly find what I'm looking for.
 
-**Estimated Size:** Jens (md), Charles (md),
+**Estimated Size:** Jens (md), Charles (md), MaryH (md)
 
 **Acceptance Criteria:**
 
