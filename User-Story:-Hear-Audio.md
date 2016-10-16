@@ -1,6 +1,6 @@
 Story: As a user, I want to hear audio of a poem so that I don’t have to read the poem on screen.
 
-Estimated Size: Small
+Estimated Size: MaryP (Small), MaryH(sm)
 
 Acceptance Criteria:
 
