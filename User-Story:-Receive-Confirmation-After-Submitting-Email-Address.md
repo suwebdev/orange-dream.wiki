@@ -1,6 +1,6 @@
 Story: As a user, I want to receive confirmation after submitting my email address so that I know I will receive poetry magazine communications.
 
-Estimated Size: Medium
+Estimated Size: MaryP (Medium), MaryH (md)
 
 Acceptance Criteria:
 
