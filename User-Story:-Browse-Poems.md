@@ -4,5 +4,5 @@ Estimated Size: Small
 
 Acceptance Criteria:
 
-User can browse through poems without first selecting topic, title, author or other filter criteria
-User can browse poems using the keyboard
+* User can browse through poems without first selecting topic, title, author or other filter criteria
+* User can browse poems using the keyboard
