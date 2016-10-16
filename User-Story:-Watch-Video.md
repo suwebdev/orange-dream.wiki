@@ -1,6 +1,6 @@
 Story: As a user, I want to watch video about a poem so I can gain insight about that poem or author.
 
-Estimated Size: Medium
+Estimated Size: MaryP (Medium), MaryH (sm)
 
 Acceptance Criteria:
 
