@@ -1,6 +1,6 @@
 Story: As a user,  I want suggestions of poems and images (based on shared themes, styles, authors, and artists) similar to those that I like, so that I can find new work that fits into my aesthetic.
 
-Estimated Size: Jens (lg), Charles (lg)
+Estimated Size: Jens (lg), Charles (lg), MaryH (xl)
 
 Acceptance Criteria:
 
