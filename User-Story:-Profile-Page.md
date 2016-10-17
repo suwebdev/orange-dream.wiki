@@ -1,6 +1,6 @@
 Story: As a user, I want to edit my profile page, so that the page provides some information about me.
 
-Estimated Size: Jens (lg), Charles (lg), MaryH (xl)
+Estimated Size: Jens (lg), Charles (lg), MaryH (xl), MaryP (xl)
 
 Acceptance Criteria:
 
