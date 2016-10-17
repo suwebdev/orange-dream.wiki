@@ -1,6 +1,6 @@
 Story: As a visually impaired user, I want the site to be set up to support screen readers, so that I can fully engage with the content.
 
-Estimated Size: Jens (lg), Charles (lg), MaryH (md)
+Estimated Size: Jens (lg), Charles (lg), MaryH (md), MaryP (md)
 
 Acceptance Criteria:
 
