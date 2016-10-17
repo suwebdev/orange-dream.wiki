@@ -1,6 +1,6 @@
 Story: As a user, I want to suggest poems to be added to the site, so that I can suggest good additions to the site.
 
-Estimated Size: Jens (md), Charles (2 weeks), MaryH (md)
+Estimated Size: Jens (md), Charles (2 weeks), MaryH (md), MaryP (md)
 
 Acceptance Criteria:
 
