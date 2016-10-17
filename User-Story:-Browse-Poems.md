@@ -1,6 +1,6 @@
 Story: As a user, I want to browse through poems without selecting a topic, author, or title so I can happen upon unfamiliar poems.
 
-Estimated Size: MaryP(Small) MaryH(md)
+Estimated Size: MaryP(S) MaryH(md)
 
 Acceptance Criteria:
 
