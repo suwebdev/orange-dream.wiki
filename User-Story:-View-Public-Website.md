@@ -1,6 +1,6 @@
 **Story:** As a User, I want to view the website on a publicly available server, so that I can enjoy poetry and images.
 
-**Estimated Size:** Charles (lg)
+**Estimated Size:** Charles (lg), MaryP (sm)
 
 **Acceptance Criteria:**
 
