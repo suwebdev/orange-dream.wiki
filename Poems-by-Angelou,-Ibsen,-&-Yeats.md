@@ -1,13 +1,20 @@
 Maya Angelou
 
 Awaking in New York
+
 Shaker, Why Don’t You Sing, 1983
 
+
 Curtains forcing their will   
+
 against the wind, 
+
 children sleep, 
+
 exchanging dreams with   
+
 seraphim. The city 
+
 drags itself awake on   
 subway straps; and 
 I, an alarm, awake as a   
